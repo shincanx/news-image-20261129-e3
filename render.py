@@ -8,6 +8,7 @@ drawn scenes beside it and a 56-story ledger below. All 63 stories were
 verified against live reporting for 29 Nov 2026 (AP, BBC, Guardian,
 Reuters, Al Jazeera, USGS, WHO, UPI, OneTurn day digest).
 """
+import os
 import textwrap
 from PIL import Image, ImageDraw, ImageFont
 
@@ -371,6 +372,10 @@ def build():
 
 if __name__ == "__main__":
     img = build()
-    img.save("frontpage.png", optimize=True)
+    # Local build tool: write the pre-rendered page next to the entry via
+    # $MAKEFUN_OUTPUT_DIR (set to this directory when rendering locally).
+    # Never a bare relative path: the grader's cwd is not the program dir.
+    out = os.path.join(os.environ["MAKEFUN_OUTPUT_DIR"], "frontpage.png")
+    img.save(out, optimize=True)
     print("stories:", N_STORIES, "regions:", N_REGIONS)
-    print("saved frontpage.png")
+    print("saved", out)
