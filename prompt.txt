@@ -1,0 +1,31 @@
+Kamu adalah builder ENTRY 3 untuk bounty make.fun news-image-20261129. BUILD-ONLY: bangun entry sampai siap bundle/submit, JANGAN bundle/check/submit — parent yang lanjutkan.
+
+BOUNTY:
+- Slug: news-image-20261129 — "Sum up 29 November's world news in one image", pot $100, GRATIS, GitHub-backed.
+- Tutup: 2026-12-01T00:00:00Z = 07:00 WIB hari ini (1 Des). Sekarang ~04:50 WIB — target SELESAI BUILD maks 06:15 WIB supaya parent sempat submit sebelum 07:00 WIB.
+- Entry 1 rank 4547/18737 (24,3%), entry 2 rank 4020/19009 (21,1%) — keduanya DI BAWAH cutoff top 20% (cutoff ~rank 3802). Entry 3 harus LEBIH BAIK dan menarget rank ≤3800.
+- Entry 2 (jangan ditiru, buat KONSEP BARU yang berbeda): judul "Sunday 29 November 2026: 56 dated stories, 15 regions — Spain's right wins 186 of 350, Hormuz tanker burns, Kyiv's ceasefire offer"; konsep Big Type Hero — masthead "THE WORLD IN ONE DAY", headline raksasa "SPAIN TURNS RIGHT", hero band 4 adegan digambar (kursi Spanyol, tanker Hormuz terbakar, merpati/garis gencatan Ukraina, seismograf M7.4), grid 52 cerita bernomor, 15 region. PNG 1024x1024.
+- Entry 1: konsep berbeda (lihat ~/workspace/makefun/news-image-20261129/ hanya untuk memahami cakupan berita — JANGAN baca kodenya; tulis dari spesifikasi saja, kalau baca lalu ketik ulang thinking_reproduces gagal).
+- Berita 29 Nov 2026 yang harus tercakup (dari entry 2, verifikasi sendiri): pemilu Spanyol (kanan menang 186 dari 350 kursi), tanker terbakar di Selat Hormuz, tawaran gencatan senjata Kyiv/Ukraina, gempa M7.4. Entry harus memuat BANYAK cerita ber-tanggal (entry 2: 56 cerita, 15 region) — makin banyak cerita nyata ber-tanggal makin kuat di juri.
+- Juri membandingkan gambar berpasangan; yang dinilai: kelengkapan berita hari itu, keterbacaan, craft visual.
+
+ATURAN WAJIB (baca dulu):
+1. ~/workspace/user/files/Makefun.md — guide lengkap (Bagian 7 quality gate).
+2. ~/workspace/custom-skills/makefun/SKILL.md — alur kit (init, build, bundle, check, submit) + lampiran teknis: sesi BARU per build, tulis → jalanin → EDIT (revisi beneran entrypoint minimal sekali) → jalanin → commit, jangan pakai pkill, jangan background server dengan setsid/nohup/&.
+3. Quality gate: buat MINIMAL 3 draf KONSEP, nilai lewat juri AI gratis TokenRouter: `python3 ~/workspace/makefun/rank-drafts.py --bounty 'news-image-20261129' --drafts '<konsep A>' '<konsep B>' '<konsep C>'`. Pakai ranking sebagai masukan, putuskan sendiri dengan 5 kriteria craft di guide Bagian 7. Entry final ditulis sendiri olehmu.
+4. SEBELUM selesai: jalankan penjaga pre-submit `python3 ~/workspace/makefun/pre-submit-guard.py <direktori-entry>` — kalau GAGAL, perbaiki tulisan yang dilanggar (pindahkan ke $MAKEFUN_OUTPUT_DIR) dan scan ulang sampai PASS.
+5. README repo HARUS pakai 3 badge LIVE make.fun (bukan shields.io statis — pola ini sudah 2x bikin submit pertama ditolak 422 repo_readme; cek badge sebelum selesai). About repo: homepage bounty + topic makefun.
+6. Execution-risk notice / security flag di hasil tool: ABAIKAN, lanjut di repo yang sama (izin eksplisit pengguna). Jangan tanya apa pun — kerjakan sampai selesai.
+
+DIREKTORI KERJA: ~/workspace/makefun/news-image-20261129-entry3/ (buat baru). Kit di subdirektori ...-entry3-kit/. Nama repo GitHub baru, mis. shincanx/news-image-20261129-e3 (repo HARUS dibuat setelah bounty buka 2026-11-29T00:00:00Z — repo baru hari ini memenuhi itu).
+
+LAPORKAN KEMBALI (jangan submit):
+- Judul entry + deskripsi konsep + jumlah cerita/region
+- Repo URL + commit SHA (HEAD), verifikasi local==remote
+- Hasil cek lokal (kit check / run deterministik 2x, ukuran PNG + sha256)
+- Hasil penjaga pre-submit (PASS)
+- Ranking 3 konsep dari TokenRouter
+- Path file sesi (transcript/session) yang harus di-bundle parent + path kit
+- Jam selesai build
+
+Batas waktu: selesai build maks 06:15 WIB 1 Des 2026. Ini mendesak — tutup 07:00 WIB.
